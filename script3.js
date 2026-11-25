@@ -17,7 +17,7 @@ const compliments = [
   "You're a good friend, and I hope life treats you kindly"
 ];
 const SAVE_KEY = "friendshipSlotGame_v1";
-const DAILY_SPINS = 3;
+const DAILY_SPINS = 13;
 const DAILY_BONUS_SPIN_LIMIT = 2;
 // Paste your deployed Google Apps Script Web App URL here.
 const GOOGLE_SHEETS_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbxrSl5yroei1M-wGKQgsOKXUyliM5I7ft9ThkeF4OY4gOXbjS_bQr7MnkoV53AtoQF0OA/exec";
